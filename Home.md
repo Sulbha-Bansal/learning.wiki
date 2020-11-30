@@ -1,0 +1,7 @@
+What is a Blotter?
+A blotter is a record of trades and the details of the trades made over a period of time (usually one trading day). The details of a trade will include such things as the time, price, order size, and a specification of whether it was a buy or sell order. The blotter is usually created through a trading software program that records the trades made through a data feed.
+Understanding Blotters
+The purpose of a trade blotter is to carefully document trades so that they can be reviewed and confirmed by a trader or brokerage firm. The blotter is used in the stock market, foreign exchange market, and the bond market. It can be customized based on the needs of the user. A trade blotter is also used in the options and commodity market.
+des what security was traded, the time of trade, the quantity and price of sale or purchase, the ECN market the trade occurred over, and whether it was a buy, sell, or short order.
+
+The blotter also indicates whether a trade was settled appropriately and includes orders that were entered but canceled before being filled. The trader can customize what details to be shown on the blotter. A broker uses a blotter to keep record of all transactions in the event that any issue with a trade arises.
